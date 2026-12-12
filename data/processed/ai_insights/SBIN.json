@@ -1,0 +1,71 @@
+{
+  "audit": {
+    "file": "SBIN.csv.zip",
+    "rows": 252552,
+    "columns": [
+      "timestamp",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "missing": {
+      "timestamp": 0,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_timestamps": 0,
+    "first": "2017-05-15T09:15:00",
+    "last": "2020-02-07T15:29:00",
+    "source": "Supplied one-minute bars with epoch timestamps. Price adjustment is unverified.",
+    "invalid_dates": 0,
+    "invalid_ohlcv_rows": 1,
+    "duplicates_removed": 0,
+    "complete_sessions": 665,
+    "invalid_or_incomplete_sessions": 10
+  },
+  "issue": null,
+  "xgboost_version": "3.4.1",
+  "periods": {
+    "train": {
+      "rows": 169,
+      "start": "2018-03-27",
+      "end": "2019-02-14"
+    },
+    "validation": {
+      "rows": 87,
+      "start": "2019-05-06",
+      "end": "2019-09-11"
+    },
+    "test": {
+      "rows": 50,
+      "start": "2019-09-12",
+      "end": "2020-02-07"
+    }
+  },
+  "test": {
+    "xgboost": {
+      "mae": 1.6727107184529362,
+      "rmse": 2.3376936880926213
+    },
+    "baseline": {
+      "mae": 1.6857092940660905,
+      "rmse": 2.3985477198623317
+    }
+  },
+  "validation": {
+    "mae": 1.7819218567125081,
+    "rmse": 2.331541947284539
+  },
+  "forecast": {
+    "date": "2020-02-07",
+    "return": 0.41186952590942383,
+    "close": 319.8,
+    "estimated_close": 321.11715874385834
+  }
+}

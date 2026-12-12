@@ -1,0 +1,90 @@
+{
+  "audit": {
+    "file": "RELIANCE.csv.csv",
+    "rows": 5306,
+    "columns": [
+      "Date",
+      "Symbol",
+      "Series",
+      "Prev Close",
+      "Open",
+      "High",
+      "Low",
+      "Last",
+      "Close",
+      "VWAP",
+      "Volume",
+      "Turnover",
+      "Trades",
+      "Deliverable Volume",
+      "%Deliverble"
+    ],
+    "missing": {
+      "Date": 0,
+      "Symbol": 0,
+      "Series": 0,
+      "Prev Close": 0,
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Last": 0,
+      "Close": 0,
+      "VWAP": 0,
+      "Volume": 0,
+      "Turnover": 0,
+      "Trades": 2850,
+      "Deliverable Volume": 514,
+      "%Deliverble": 514
+    },
+    "duplicate_rows": 0,
+    "duplicate_timestamps": 0,
+    "first": "2000-01-03T00:00:00",
+    "last": "2021-04-30T00:00:00",
+    "source": "Kaggle-style NSE daily export. Close has no accompanying adjusted close or adjustment factors.",
+    "invalid_dates": 0,
+    "invalid_ohlcv_rows": 0,
+    "duplicates_removed": 0,
+    "complete_sessions": 5306,
+    "invalid_or_incomplete_sessions": 0,
+    "previous_close_disagreements": 0
+  },
+  "issue": null,
+  "xgboost_version": "3.4.1",
+  "periods": {
+    "train": {
+      "rows": 3664,
+      "start": "2000-03-13",
+      "end": "2014-11-24"
+    },
+    "validation": {
+      "rows": 795,
+      "start": "2014-11-25",
+      "end": "2018-02-07"
+    },
+    "test": {
+      "rows": 795,
+      "start": "2018-02-08",
+      "end": "2021-04-30"
+    }
+  },
+  "test": {
+    "xgboost": {
+      "mae": 1.4964978240924203,
+      "rmse": 2.207582701959531
+    },
+    "baseline": {
+      "mae": 1.4868971072121868,
+      "rmse": 2.181276840142893
+    }
+  },
+  "validation": {
+    "mae": 1.2255257669154596,
+    "rmse": 2.377033171105473
+  },
+  "forecast": {
+    "date": "2021-04-30",
+    "return": -0.029887333512306213,
+    "close": 1994.5,
+    "estimated_close": 1993.9038971330972
+  }
+}

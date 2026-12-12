@@ -1,0 +1,27 @@
+{
+  "audit": {
+    "file": "tcs.csv",
+    "rows": 16,
+    "columns": [
+      "Company",
+      "NSE Symbol",
+      "BSE Code",
+      "Sector",
+      "Industry"
+    ],
+    "missing": {
+      "Company": 0,
+      "NSE Symbol": 0,
+      "BSE Code": 0,
+      "Sector": 0,
+      "Industry": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_timestamps": null,
+    "first": null,
+    "last": null,
+    "source": "Supplied file is a company directory."
+  },
+  "issue": "Missing required date/time and OHLCV columns.",
+  "xgboost_version": "3.4.1"
+}

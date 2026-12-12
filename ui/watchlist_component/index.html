@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock watchlist controls</title>
+<link rel="stylesheet" href="theme_tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; color: var(--ink); }
+  #watchlist { padding: 3px; }
+  .stock, .row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .6rem; }
+  .stock-name, .row-name { min-width: 0; overflow-wrap: anywhere; }
+  .ticker { font-weight: 700; }
+  .company { color: var(--muted); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .row { padding: .7rem 0; border-bottom: 1px solid var(--border); }
+  .row:first-child { padding-top: .2rem; }
+  .row:last-child { border-bottom: 0; padding-bottom: .2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+  button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: .42rem .72rem; cursor: pointer; }
+  button:hover, button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .notice { color: var(--warning-ink); margin: 0 0 .5rem; }
+  .notice:empty { display: none; }
+  h2 { font-size: 1.15rem; margin: 0 0 .35rem; }
+  p { margin: 0 0 .6rem; }
+</style>
+<section id="watchlist" aria-label="Watchlist"></section>
+<script src="watchlist.js"></script>
+</html>

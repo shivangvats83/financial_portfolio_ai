@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "file": "INFY.csv",
+    "rows": 1246,
+    "columns": [
+      "Datetime",
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume",
+      "Dividends",
+      "Stock Splits"
+    ],
+    "missing": {
+      "Datetime": 0,
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0,
+      "Dividends": 0,
+      "Stock Splits": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_timestamps": 0,
+    "first": "2018-01-01T00:00:00",
+    "last": "2023-01-13T00:00:00",
+    "source": "Supplied daily export with dividends and splits fields. Price adjustment policy is unverified.",
+    "invalid_dates": 0,
+    "invalid_ohlcv_rows": 0,
+    "duplicates_removed": 0,
+    "complete_sessions": 1246,
+    "invalid_or_incomplete_sessions": 0
+  },
+  "issue": null,
+  "xgboost_version": "3.4.1",
+  "periods": {
+    "train": {
+      "rows": 822,
+      "start": "2018-03-14",
+      "end": "2021-07-14"
+    },
+    "validation": {
+      "rows": 186,
+      "start": "2021-07-15",
+      "end": "2022-04-18"
+    },
+    "test": {
+      "rows": 186,
+      "start": "2022-04-19",
+      "end": "2023-01-13"
+    }
+  },
+  "test": {
+    "xgboost": {
+      "mae": 1.3224562829610234,
+      "rmse": 1.7088565126223871
+    },
+    "baseline": {
+      "mae": 1.3145147366296908,
+      "rmse": 1.6601971317178021
+    }
+  },
+  "validation": {
+    "mae": 1.1465645233066954,
+    "rmse": 1.526393395891841
+  },
+  "forecast": {
+    "date": "2023-01-13",
+    "return": 0.13868851959705353,
+    "close": 1503.6500244140625,
+    "estimated_close": 1505.7354143728433
+  }
+}
